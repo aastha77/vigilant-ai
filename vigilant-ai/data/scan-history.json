@@ -1,0 +1,383 @@
+[
+  {
+    "id": "696ac4e5-f328-4800-a5c5-85bb856f2234",
+    "timestamp": "2026-05-08T07:48:17.250Z",
+    "file_name": "download 1.jpg",
+    "verdict": "Real",
+    "authenticity_score": 97,
+    "anomalies": [],
+    "heuristic_checks": [
+      {
+        "name": "EXIF Verification",
+        "passed": true,
+        "points_delta": 2,
+        "details": "EXIF block parsed successfully for forensic inspection."
+      },
+      {
+        "name": "Metadata Integrity",
+        "passed": true,
+        "points_delta": 0,
+        "details": "No suspicious software signature found in metadata tags."
+      },
+      {
+        "name": "Compression Analysis",
+        "passed": true,
+        "points_delta": 3,
+        "details": "Compression ratio is within expected range (0.212 bytes/pixel)."
+      }
+    ],
+    "report": {
+      "file_name": "download 1.jpg",
+      "scan_timestamp": "2026-05-08T07:48:17.250Z",
+      "authenticity_score": 97,
+      "is_manipulated": false,
+      "metadata_report": {
+        "noise_patterns": "Noise distribution appears consistent with authentic acquisition.",
+        "pixel_inconsistencies": "Pixel continuity remains inside forensic baselines."
+      },
+      "anomalies": [],
+      "heuristic_checks": [
+        {
+          "name": "EXIF Verification",
+          "passed": true,
+          "points_delta": 2,
+          "details": "EXIF block parsed successfully for forensic inspection."
+        },
+        {
+          "name": "Metadata Integrity",
+          "passed": true,
+          "points_delta": 0,
+          "details": "No suspicious software signature found in metadata tags."
+        },
+        {
+          "name": "Compression Analysis",
+          "passed": true,
+          "points_delta": 3,
+          "details": "Compression ratio is within expected range (0.212 bytes/pixel)."
+        }
+      ],
+      "noise_distribution": [
+        {
+          "index": 1,
+          "value": 88
+        },
+        {
+          "index": 2,
+          "value": 100
+        },
+        {
+          "index": 3,
+          "value": 90
+        },
+        {
+          "index": 4,
+          "value": 100
+        },
+        {
+          "index": 5,
+          "value": 92
+        },
+        {
+          "index": 6,
+          "value": 100
+        },
+        {
+          "index": 7,
+          "value": 94
+        },
+        {
+          "index": 8,
+          "value": 100
+        }
+      ],
+      "frequency_domain": [
+        {
+          "index": 1,
+          "value": 8
+        },
+        {
+          "index": 2,
+          "value": 4
+        },
+        {
+          "index": 3,
+          "value": 10
+        },
+        {
+          "index": 4,
+          "value": 4
+        },
+        {
+          "index": 5,
+          "value": 12
+        },
+        {
+          "index": 6,
+          "value": 4
+        },
+        {
+          "index": 7,
+          "value": 14
+        },
+        {
+          "index": 8,
+          "value": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "5af2b13e-a092-42f4-b1da-0ccd0d8b1adb",
+    "timestamp": "2026-05-07T17:34:10.931Z",
+    "file_name": "Picture1.png",
+    "verdict": "Real",
+    "authenticity_score": 97,
+    "anomalies": [],
+    "heuristic_checks": [
+      {
+        "name": "EXIF Verification",
+        "passed": true,
+        "points_delta": 2,
+        "details": "EXIF block parsed successfully for forensic inspection."
+      },
+      {
+        "name": "Metadata Integrity",
+        "passed": true,
+        "points_delta": 0,
+        "details": "No suspicious software signature found in metadata tags."
+      },
+      {
+        "name": "Compression Analysis",
+        "passed": true,
+        "points_delta": 3,
+        "details": "Compression ratio is within expected range (1.291 bytes/pixel)."
+      }
+    ],
+    "report": {
+      "file_name": "Picture1.png",
+      "scan_timestamp": "2026-05-07T17:34:10.931Z",
+      "authenticity_score": 97,
+      "is_manipulated": false,
+      "metadata_report": {
+        "noise_patterns": "Noise distribution appears consistent with authentic acquisition.",
+        "pixel_inconsistencies": "Pixel continuity remains inside forensic baselines."
+      },
+      "anomalies": [],
+      "heuristic_checks": [
+        {
+          "name": "EXIF Verification",
+          "passed": true,
+          "points_delta": 2,
+          "details": "EXIF block parsed successfully for forensic inspection."
+        },
+        {
+          "name": "Metadata Integrity",
+          "passed": true,
+          "points_delta": 0,
+          "details": "No suspicious software signature found in metadata tags."
+        },
+        {
+          "name": "Compression Analysis",
+          "passed": true,
+          "points_delta": 3,
+          "details": "Compression ratio is within expected range (1.291 bytes/pixel)."
+        }
+      ],
+      "noise_distribution": [
+        {
+          "index": 1,
+          "value": 88
+        },
+        {
+          "index": 2,
+          "value": 100
+        },
+        {
+          "index": 3,
+          "value": 90
+        },
+        {
+          "index": 4,
+          "value": 100
+        },
+        {
+          "index": 5,
+          "value": 92
+        },
+        {
+          "index": 6,
+          "value": 100
+        },
+        {
+          "index": 7,
+          "value": 94
+        },
+        {
+          "index": 8,
+          "value": 100
+        }
+      ],
+      "frequency_domain": [
+        {
+          "index": 1,
+          "value": 5
+        },
+        {
+          "index": 2,
+          "value": 4
+        },
+        {
+          "index": 3,
+          "value": 7
+        },
+        {
+          "index": 4,
+          "value": 4
+        },
+        {
+          "index": 5,
+          "value": 9
+        },
+        {
+          "index": 6,
+          "value": 4
+        },
+        {
+          "index": 7,
+          "value": 11
+        },
+        {
+          "index": 8,
+          "value": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "760093f5-5d01-4303-ae45-36cb69778a44",
+    "timestamp": "2026-05-07T17:25:07.679Z",
+    "file_name": "self.jpg",
+    "verdict": "Real",
+    "authenticity_score": 97,
+    "anomalies": [],
+    "heuristic_checks": [
+      {
+        "name": "EXIF Verification",
+        "passed": true,
+        "points_delta": 2,
+        "details": "EXIF block parsed successfully for forensic inspection."
+      },
+      {
+        "name": "Metadata Integrity",
+        "passed": true,
+        "points_delta": 0,
+        "details": "No suspicious software signature found in metadata tags."
+      },
+      {
+        "name": "Compression Analysis",
+        "passed": true,
+        "points_delta": 3,
+        "details": "Compression ratio is within expected range (0.371 bytes/pixel)."
+      }
+    ],
+    "report": {
+      "file_name": "self.jpg",
+      "scan_timestamp": "2026-05-07T17:25:07.679Z",
+      "authenticity_score": 97,
+      "is_manipulated": false,
+      "metadata_report": {
+        "noise_patterns": "Noise distribution appears consistent with authentic acquisition.",
+        "pixel_inconsistencies": "Pixel continuity remains inside forensic baselines."
+      },
+      "anomalies": [],
+      "heuristic_checks": [
+        {
+          "name": "EXIF Verification",
+          "passed": true,
+          "points_delta": 2,
+          "details": "EXIF block parsed successfully for forensic inspection."
+        },
+        {
+          "name": "Metadata Integrity",
+          "passed": true,
+          "points_delta": 0,
+          "details": "No suspicious software signature found in metadata tags."
+        },
+        {
+          "name": "Compression Analysis",
+          "passed": true,
+          "points_delta": 3,
+          "details": "Compression ratio is within expected range (0.371 bytes/pixel)."
+        }
+      ],
+      "noise_distribution": [
+        {
+          "index": 1,
+          "value": 96
+        },
+        {
+          "index": 2,
+          "value": 85
+        },
+        {
+          "index": 3,
+          "value": 98
+        },
+        {
+          "index": 4,
+          "value": 87
+        },
+        {
+          "index": 5,
+          "value": 100
+        },
+        {
+          "index": 6,
+          "value": 89
+        },
+        {
+          "index": 7,
+          "value": 100
+        },
+        {
+          "index": 8,
+          "value": 91
+        }
+      ],
+      "frequency_domain": [
+        {
+          "index": 1,
+          "value": 12
+        },
+        {
+          "index": 2,
+          "value": 4
+        },
+        {
+          "index": 3,
+          "value": 14
+        },
+        {
+          "index": 4,
+          "value": 4
+        },
+        {
+          "index": 5,
+          "value": 4
+        },
+        {
+          "index": 6,
+          "value": 5
+        },
+        {
+          "index": 7,
+          "value": 4
+        },
+        {
+          "index": 8,
+          "value": 7
+        }
+      ]
+    }
+  }
+]
